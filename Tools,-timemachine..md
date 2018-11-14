@@ -9,6 +9,7 @@ Here we are:
 
 ## Qt SDK 1.2.1
 [https://fami.codefreak.ru/mirrors/qt/nokia_qt_sdk/Qt%20SDK%201.2.1/](https://fami.codefreak.ru/mirrors/qt/nokia_qt_sdk/Qt%20SDK%201.2.1/)
+
 The Qt SDK delivers a complete toolset that supports the creation of Qt apps. Its features include:
 • Qt and Qt Mobility APIs for Symbian, MeeGo, desktop, and simulator targets.
 • Qt Quick, Qt Quick Components, and the Qt Creator IDE to provide a complete solution for UI
@@ -18,9 +19,16 @@ development.
 
 ## N9.dy.fi
 [http://n9.dy.fi/qt-and-qtquick-index/](http://n9.dy.fi/qt-and-qtquick-index/)
+
 An invaluable blog from Finland, with some nice lesson on how to start developing for Harmattan.
 
 ## Nokia UX Guidelines for Meego
 [http://n9.dy.fi/meego/UX/](http://n9.dy.fi/meego/UX/)
+
 Always under n9.dy.fi, this section keep the Ux guidelines for creative and UI designers.
 Still actual, in a time of swipe.
+
+## Tha API reference 
+[http://n9.dy.fi/meego/html/main.html](http://n9.dy.fi/meego/html/main.html).
+Aimed to QT/C++ developer, but also to the newbie and UI designers who want go over the limit and start coding.
+Well written, ordered, with sample code.
